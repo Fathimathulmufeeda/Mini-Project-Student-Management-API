@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using StudentManagementAPI.Data;
+using StudentManagementAPI.services;
 var builder = WebApplication.CreateBuilder(args);
 
 
@@ -17,6 +18,8 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddScoped<IStudentService, StudentService>();
 
 
 var app = builder.Build();
