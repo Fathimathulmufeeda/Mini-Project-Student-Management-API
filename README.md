@@ -125,6 +125,10 @@ dotnet run
 
 Open the address shown in the terminal and add `/swagger`, for example `https://localhost:xxxx/swagger`. From there you can try every endpoint directly in the browser.
 
+screenshot:-
+<img width="1526" height="784" alt="image" src="https://github.com/user-attachments/assets/ac5d9b8d-a9e2-4a90-a31e-e96972080517" />
+
+
 ---
 
 ## What I Learned
